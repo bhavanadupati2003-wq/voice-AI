@@ -1,0 +1,10 @@
+streamlit
+google-generativeai
+faiss-cpu
+sentence-transformers
+pypdf
+SpeechRecognition
+pyttsx3
+pyaudio
+langchain
+dotenv
